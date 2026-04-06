@@ -8,7 +8,7 @@
 ![License](https://img.shields.io/badge/License-Learning-lightgrey)
 
 A simple and responsive Pizza Menu application built with React.js.
-This project is part of Jonas Schmedtmann's React course and focuses on core React concepts like components, props, and JSX.
+This project is focuses on core React concepts like components, props, and JSX.
 
 ---
 
