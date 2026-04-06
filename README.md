@@ -94,7 +94,7 @@ This project is for **learning purposes only** and not intended for commercial u
 **Md Rana**  
 Frontend Engineer (Javascript / React / Next.js)
 
-- 🔗 LinkedIn: [https://www.linkedin.com/in/iamtheasad/](#)
+- 🔗 LinkedIn: https://www.linkedin.com/in/iamtheasad
 - 🐙 GitHub: https://github.com/iamtheasad
 
 ---
